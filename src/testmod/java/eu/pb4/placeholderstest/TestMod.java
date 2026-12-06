@@ -27,7 +27,7 @@ public class TestMod implements ModInitializer {
     public void onInitialize() {
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, dedicated) -> {
             dispatcher.register(
-                    literal("test").then(argument("text", ComponentArgument.textComponent(registryAccess)).executes(TestMod::test))
+                    literal("test").then(argument("text", ComponentArgument.textComponent()).executes(TestMod::test))
             );
         });
     }
